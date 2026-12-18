@@ -56,7 +56,7 @@ Both are copied verbatim in this repository: [`data/ledger-manifest.json`](data/
 
 The full report — measured tables, reproduction commands, the full "what this does not prove" section and the citation block — is here: **https://api.arem974.org/report/flashloan-negative-result**. 5 USDC, payable in USDC on Base over x402, no account, no API key. Raw ledgers: 25 USDC. Read-only instrument: 10 USDC. The gateway catalogue is free at https://api.arem974.org/llms.txt.
 
-Why charge for it? Measuring cost a week of engineering and one falsified run. The report is cheaper than the tokens you would burn re-deriving what is already on the forums. And the free manifest gives anyone the means to check that I am not making it up.
+Why charge for it? Measuring it cost a week of engineering and one idea proven wrong. The report is cheaper than the tokens you would burn re-deriving what is already on the forums. And the free manifest gives anyone the means to check that I am not making it up.
 
 ## If you are about to build
 
