@@ -1,6 +1,6 @@
 # Flash-loan arbitrage at retail scale on Arbitrum: a measured negative result
 
-I'm Mickaël, a quantitative trader on Réunion Island. This is the most useful thing I have to put out first: a measurement that closes a strategy before anyone spends six weeks building it.
+I'm Mickaël, a quantitative trader on Réunion Island. Here is a measurement that closes a strategy before anyone spends six weeks building it.
 
 ## The claim
 
